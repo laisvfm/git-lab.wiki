@@ -8,6 +8,6 @@ While the repository's `README.md` serves as a quick cheat sheet for daily comma
 
 Navigate through our documentation below:
 
-* [⚙️ Git Survival Guide (Aliases & Setup)](https://github.com/laisvfm/git-lab/wiki/Git-Survival-Guide)
-* [✍️ Commit Guidelines & Conventions](https://github.com/laisvfm/git-lab/wiki/Commit-Guidelines)
-* [🤝 The GitHub Team Workflow](https://github.com/laisvfm/git-lab/wiki/GitHub-Team-Workflow)
+* [⚙️ Git Survival Guide (Aliases & Setup)](https://github.com/laisvfm/git-lab/wiki/Git%E2%80%90Survival%E2%80%90Guide)
+* [✍️ Commit Guidelines & Conventions](https://github.com/laisvfm/git-lab/wiki/Commit%E2%80%90Guidelines)
+* [🤝 The GitHub Team Workflow](https://github.com/laisvfm/git-lab/wiki/GitHub%E2%80%90Team%E2%80%90Workflow)
